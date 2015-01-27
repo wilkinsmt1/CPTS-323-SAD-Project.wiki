@@ -1,4 +1,4 @@
-Description goes here: This project includes creating game using a missile launch tool that will hit enemy targets.
+Description goes here: This project includes creating a game using a missile launch tool that will hit enemy targets.
 
 
 Subpages:
