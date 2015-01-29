@@ -1,6 +1,4 @@
-This is the System Users page.
-
-Users:
+# Users:
 * GameServer: The game server will be the raspberry pi. It will be used for file storage and program testing.
 
 
