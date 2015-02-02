@@ -1,8 +1,7 @@
 # Users:
-* GameServer: The game server will be the raspberry pi. It will be used for file storage and program testing.
+* GameServer: The game server will be the software application on the raspberry pi. It will be used to host the game, and provide information on the current targets that are in the game.
+
+* GameClient: The game client is the software application that communicates with the missile launcher and the Raspberry pi. It will have features that control the missile launcher, and be able to send and receive information about the game from the Game Server.
 
 
-* GameClient: The game client is the game program that links the game to the server. It will get information from the storage on the raspberry pi. 
-
-
-* Operator: The operator keeps the players from breaking the rules of the game. It allows the game to be played in the way it was intended.
+* Operator: The operator is a human being that will interface with the Game client. They will program and test the game client as well as make adjustments to the missile launcher in between games.
