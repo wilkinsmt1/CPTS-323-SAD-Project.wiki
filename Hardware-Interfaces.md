@@ -1,10 +1,10 @@
 Hardware Interfaces used in this project include:
-raspberry pi
-dream cheeky missile launcher
-camera
+* Raspberry pi
+* Dream Cheeky Missile Launcher
+* Camera
 
 Other necessary hardware interfaces:
-monitor
-keyboard
-mouse
+* Monitor
+* Keyboard
+* Mouse
 
