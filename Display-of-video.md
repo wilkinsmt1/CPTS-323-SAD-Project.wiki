@@ -1,1 +1,1 @@
-This page is for displaying video.
+When the user clicks on the icon with the video camera attached to the computer, the video will display the game contents.
