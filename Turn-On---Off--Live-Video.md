@@ -1,1 +1,1 @@
-This page is for turning on/off live video.
+This page is for turning on / off live video.
