@@ -1,0 +1,1 @@
+This page is for displaying if the game mode is automated, and currently is in progress.
