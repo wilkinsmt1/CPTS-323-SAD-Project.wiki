@@ -1,1 +1,1 @@
-This page is for turning on/off live video.
+When the operator selects the Video:On/Off icon, the video turns on or off; the first push of the icon turns the video on, the next turns the video off, and so forth.
