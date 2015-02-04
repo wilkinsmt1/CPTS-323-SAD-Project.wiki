@@ -1,1 +1,1 @@
-This page is for listing available targets.
+When the operator clicks "Lit of available targets", the screen will display the list of enemy targets that are still available to shoot. 
