@@ -3,6 +3,6 @@ When the operator selects "Setup/Configuration Settings", the Setup/Configuratio
 Setup/Configuration Menu:  
 1. Missile Launcher Control Settings   
 2. Monitor/Camera Settings  
-3. Raspberry Pi/Server Settings
-4. User Instructions
+3. Raspberry Pi/Server Settings  
+  
   
