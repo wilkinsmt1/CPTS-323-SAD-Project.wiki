@@ -1,0 +1,1 @@
+When the operator selects set coordinates, a prompt will appear asking the user to enter coordinates. 
