@@ -1,1 +1,1 @@
-When the user clicks on the icon with the video camera attached to the computer, the video will display the game contents.
+When the user selects "Display Video" from the settings menu, the video camera will display live feed to the monitor.
