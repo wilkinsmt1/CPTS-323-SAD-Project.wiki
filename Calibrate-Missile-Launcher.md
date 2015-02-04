@@ -1,0 +1,1 @@
+When the operator selects calibrate missile launcher, the calibration settings will appear.
