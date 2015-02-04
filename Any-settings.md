@@ -1,6 +1,6 @@
 When the operator clicks on the icon for "Setup/Configuration Settings", then a list will appear:
 
-Selection Menu:
+Settings Menu:
 1. Setup
 2. Configuration
 
