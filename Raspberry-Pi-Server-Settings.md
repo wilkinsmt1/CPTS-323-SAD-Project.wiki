@@ -1,0 +1,1 @@
+When the operator selects Raspberry Pi/Server Settings, a list of settings related to the Raspberry Pi/Server will be displayed.
