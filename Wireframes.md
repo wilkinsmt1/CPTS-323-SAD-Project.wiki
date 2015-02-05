@@ -1,3 +1,10 @@
+1. [[Live Video]]  
+2. [[Setup/Configuration]]  
+3. [[Game View]]  
+4. [[Game Status]]  
+5. [[Target Status View (e.g. dead or alive)]]  
+6. [[Manual Missile Launcher Control]]  
+
 Start game, and mode selector.
 
 ![](https://github.com/wilkinsmt1/CPTS-323-SAD-Project/blob/master/Production/Doc/Wireframes/wireframe01wip2.png)
@@ -15,10 +22,5 @@ Manual mode: target list, live video feed, timer, and manual controls.
 ![](https://github.com/wilkinsmt1/CPTS-323-SAD-Project/blob/master/Production/Doc/Wireframes/wireframe04.png)
 
 
-1. [[Live Video]]  
-2. [[Setup/Configuration]]  
-3. [[Game View]]  
-4. [[Game Status]]  
-5. [[Target Status View (e.g. dead or alive)]]  
-6. [[Manual Missile Launcher Control]]  
+
 
