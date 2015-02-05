@@ -1,6 +1,6 @@
 When the operator selects calibrate missile launcher, the calibration settings will appear.  
   
-1) Calibrate Missile Launcher
+3) Calibrate Missile Launcher
 
 Pre-Condition: The missile launcher cannot be calibrated.
 
