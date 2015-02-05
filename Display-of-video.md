@@ -1,6 +1,6 @@
 When the user selects "Display Video" from the Manual or Auto screens, the video camera will display live feed to the monitor.  
   
-#2 Display of Video  
+2) Display of Video  
 
 Pre-Condition: The video is not displayed.
 
