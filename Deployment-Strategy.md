@@ -1,1 +1,1 @@
-This page is for Deployment Strategy.
+Our deployment strategy includes packaging the software into an installer, so the user may download and install the software. We will also create a PDF manual that details how to install and run the software.
