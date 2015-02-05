@@ -1,1 +1,1 @@
-When the user selects "Display Video" from the settings menu, the video camera will display live feed to the monitor.
+When the user selects "Display Video" from the Manual or Auto screens, the video camera will display live feed to the monitor.
