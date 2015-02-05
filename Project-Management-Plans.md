@@ -1,5 +1,7 @@
-[[Software Process Model]]  
-[[Iteration Development]]  
-[[Risks/Mitigation]]  
-[[Deployment Strategy]]  
+Subpages:
+
+* [[Software Process Model]]  
+* [[Iteration Development]]  
+* [[Risks/Mitigation]]  
+* [[Deployment Strategy]]  
 
