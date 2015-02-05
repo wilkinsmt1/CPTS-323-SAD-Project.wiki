@@ -1,1 +1,1 @@
-When the operator clicks on the "Abort Game" icon, the program will display the message "You have chosen to abort the game. Exiting!". Then the program will exit.
+When the operator clicks on the "Cancel" icon, the program will display the message "You have chosen to abort the game. Exiting!". Then the program will exit.
