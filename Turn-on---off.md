@@ -1,1 +1,1 @@
-When the operator selects the Video:On/Off icon from the settings menu, the video turns on or off; the first push of the icon turns the video on, the next turns the video off, and so forth.
+When the operator selects the Live Video icon from the Auto or Manual menu, the video turns on or off; the first push of the icon turns the video on, the next turns the video off, and so forth.
