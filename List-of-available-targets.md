@@ -1,1 +1,1 @@
-When the operator clicks "Lit of available targets", the screen will display the list of enemy targets that are still available to shoot. 
+There will be a list of targets available on the Auto or Manual screens, along with their status.
