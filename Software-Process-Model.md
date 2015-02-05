@@ -1,1 +1,1 @@
-This page is for the Software Process Model.
+For this project we will be using the Agile software process model. This model focuses on quickly releasing software and allows for requirements to be altered throughout the development of the software. This process also allows for functioning software to be released on a quick schedule.
