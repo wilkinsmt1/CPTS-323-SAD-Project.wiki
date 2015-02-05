@@ -5,6 +5,7 @@
 5. [[Target Status View (e.g. dead or alive)]]  
 6. [[Manual Missile Launcher Control]]  
 
+###Wireframe Example:
 Start game, and mode selector.
 
 ![](https://github.com/wilkinsmt1/CPTS-323-SAD-Project/blob/master/Production/Doc/Wireframes/wireframe01wip2.png)
