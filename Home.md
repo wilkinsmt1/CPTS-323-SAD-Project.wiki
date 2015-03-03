@@ -7,3 +7,4 @@ Subpages:
 * [System Users](https://github.com/wilkinsmt1/CPTS-323-SAD-Project/wiki/System-Users)
 * [Iterations](https://github.com/wilkinsmt1/CPTS-323-SAD-Project/wiki/Iterations)
 * [Project Management Plans](https://github.com/wilkinsmt1/CPTS-323-SAD-Project/wiki/Project-Management-Plans)
+* [Models](https://github.com/wilkinsmt1/CPTS-323-SAD-Project/wiki/Models)
