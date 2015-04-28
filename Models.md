@@ -23,3 +23,10 @@ UML Class Diagram for SADGUI (Project 3):
 ![](https://raw.githubusercontent.com/wilkinsmt1/CPTS-323-SAD-Project/master/Production/Doc/Diagrams/SADGUI_classUML4.png)
 6.
 ![](https://raw.githubusercontent.com/wilkinsmt1/CPTS-323-SAD-Project/master/Production/Doc/Diagrams/SADGUI_classUML5.png)
+
+UML Activity Diagram (Project 4):
+Starting and Acquiring Video
+![](https://raw.githubusercontent.com/wilkinsmt1/CPTS-323-SAD-Project/master/Production/Doc/Diagrams/SADGUI_Video_ActivtyUML.png)
+
+Starting and Executing a Game
+![](https://raw.githubusercontent.com/wilkinsmt1/CPTS-323-SAD-Project/master/Production/Doc/Diagrams/SADGUI_Game_ActivtyUML.png)
