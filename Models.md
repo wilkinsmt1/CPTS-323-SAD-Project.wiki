@@ -30,3 +30,7 @@ Starting and Acquiring Video
 
 Starting and Executing a Game
 ![](https://raw.githubusercontent.com/wilkinsmt1/CPTS-323-SAD-Project/master/Production/Doc/Diagrams/SADGUI_Game_ActivtyUML.png)
+
+
+UML Component Diagram(Project 4):
+![](https://raw.githubusercontent.com/wilkinsmt1/CPTS-323-SAD-Project/master/Production/Doc/Diagrams/SADGUI_componentdiagram.PNG)
